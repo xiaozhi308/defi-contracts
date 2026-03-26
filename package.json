@@ -1,0 +1,31 @@
+{
+  "name": "defi-contracts",
+  "version": "1.0.0",
+  "description": "DeFi Smart Contracts Collection",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "clean": "hardhat clean",
+    "coverage": "hardhat coverage"
+  },
+  "keywords": [
+    "defi",
+    "smart-contracts",
+    "solidity",
+    "ethereum",
+    "staking",
+    "dex",
+    "liquidity-mining"
+  ],
+  "author": "xiaozhi308",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
